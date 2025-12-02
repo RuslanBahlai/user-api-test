@@ -1,0 +1,11 @@
+.git
+.gitignore
+var/
+vendor/
+node_modules/
+.env.local
+.dockerignore
+Dockerfile
+docker-compose.yml
+nginx.conf
+tests/
