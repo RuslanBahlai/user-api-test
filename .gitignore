@@ -18,4 +18,5 @@
 /.phpunit.cache/
 ###< phpunit/phpunit ###
 
-/.idea/
+.idea
+/.DS_Store
